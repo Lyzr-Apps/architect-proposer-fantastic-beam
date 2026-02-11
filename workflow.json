@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "proposal_orchestrator",
+      "type": "Agent",
+      "label": "Proposal Orchestrator",
+      "nodeCategory": "agent",
+      "agent_id": "698c5aa1ba1a602a8551eb37"
+    },
+    {
+      "id": "requirements_agent",
+      "type": "Agent",
+      "label": "Requirements Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698c5a273b7504a827880fcc"
+    },
+    {
+      "id": "github_research_agent",
+      "type": "Agent",
+      "label": "GitHub Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698c5a3f35ad5c43c55a36bb"
+    },
+    {
+      "id": "standards_evaluator_agent",
+      "type": "Agent",
+      "label": "Standards Evaluator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698c5a5a6b632a1e29d76729"
+    },
+    {
+      "id": "proposal_writer_agent",
+      "type": "Agent",
+      "label": "Proposal Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698c5a822d18729588e6e548"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Final Proposal",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "proposal_orchestrator"
+    },
+    {
+      "source": "proposal_orchestrator",
+      "target": "requirements_agent"
+    },
+    {
+      "source": "proposal_orchestrator",
+      "target": "github_research_agent"
+    },
+    {
+      "source": "proposal_orchestrator",
+      "target": "standards_evaluator_agent"
+    },
+    {
+      "source": "proposal_orchestrator",
+      "target": "proposal_writer_agent"
+    },
+    {
+      "source": "requirements_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "github_research_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "standards_evaluator_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "proposal_writer_agent",
+      "target": "output_node"
+    }
+  ]
+}

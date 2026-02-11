@@ -1,0 +1,128 @@
+{
+  "agent_name": "GitHub Research Agent",
+  "agent_id": "698c5a3f35ad5c43c55a36bb",
+  "agent_purpose": "assistant",
+  "description": "Searches GitHub repositories for competitive solutions, architectural patterns, and implementation references",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "repositories_found": [
+          {
+            "name": "string",
+            "url": "string",
+            "stars": "number",
+            "description": "string"
+          }
+        ],
+        "architectural_patterns": [
+          "string"
+        ],
+        "technology_recommendations": [
+          "string"
+        ],
+        "best_practices": [
+          "string"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response for a GitHub research request. This example includes findings for a hypothetical query (e.g., 'fastapi boilerplate').",
+      "data": {
+        "repositories_found": [
+          {
+            "name": "tiangolo/fastapi",
+            "url": "https://github.com/tiangolo/fastapi",
+            "stars": 63000,
+            "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+          },
+          {
+            "name": "zhanymkanov/fastapi-best-practices",
+            "url": "https://github.com/zhanymkanov/fastapi-best-practices",
+            "stars": 2300,
+            "description": "Best practices and developer resources for FastAPI."
+          }
+        ],
+        "architectural_patterns": [
+          "Modular project structure separating routes, models, and services.",
+          "Dependency injection using FastAPI's Depends feature.",
+          "Environment-based configuration and settings management.",
+          "Asynchronous request handling and database interactions."
+        ],
+        "technology_recommendations": [
+          "FastAPI for API implementation",
+          "Pydantic for data validation",
+          "SQLAlchemy or Tortoise ORM for database access",
+          "Uvicorn or Gunicorn as ASGI servers"
+        ],
+        "best_practices": [
+          "Use Pydantic models for type-safe input/output validation.",
+          "Leverage dependency injection for clean separation of concerns.",
+          "Implement environment-based configuration using .env files.",
+          "Write async endpoints for IO-bound operations.",
+          "Include auto-generated OpenAPI docs for all endpoints."
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "GitHub Research Agent",
+      "timestamp": "2024-06-13T20:38:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response for a GitHub research request. This example includes findings for a hypothetical query (e.g., 'fastapi boilerplate').",
+      "data": {
+        "repositories_found": [
+          {
+            "name": "tiangolo/fastapi",
+            "url": "https://github.com/tiangolo/fastapi",
+            "stars": 63000,
+            "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+          },
+          {
+            "name": "zhanymkanov/fastapi-best-practices",
+            "url": "https://github.com/zhanymkanov/fastapi-best-practices",
+            "stars": 2300,
+            "description": "Best practices and developer resources for FastAPI."
+          }
+        ],
+        "architectural_patterns": [
+          "Modular project structure separating routes, models, and services.",
+          "Dependency injection using FastAPI's Depends feature.",
+          "Environment-based configuration and settings management.",
+          "Asynchronous request handling and database interactions."
+        ],
+        "technology_recommendations": [
+          "FastAPI for API implementation",
+          "Pydantic for data validation",
+          "SQLAlchemy or Tortoise ORM for database access",
+          "Uvicorn or Gunicorn as ASGI servers"
+        ],
+        "best_practices": [
+          "Use Pydantic models for type-safe input/output validation.",
+          "Leverage dependency injection for clean separation of concerns.",
+          "Implement environment-based configuration using .env files.",
+          "Write async endpoints for IO-bound operations.",
+          "Include auto-generated OpenAPI docs for all endpoints."
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "GitHub Research Agent",
+      "timestamp": "2024-06-13T20:38:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T10:34:14.812859",
+  "test_message_used": "Hello, provide a sample response"
+}

@@ -1,0 +1,58 @@
+{
+  "workflow_name": "Technical Proposal Generator",
+  "workflow_type": "manager-subagent",
+  "manager_agent": {
+    "agent_id": "698c5aa1ba1a602a8551eb37",
+    "name": "Proposal Orchestrator",
+    "role": "Manager"
+  },
+  "sub_agents": [
+    {
+      "agent_id": "698c5a273b7504a827880fcc",
+      "name": "Requirements Agent",
+      "role": "Sub-Agent",
+      "tools": ["notion"]
+    },
+    {
+      "agent_id": "698c5a3f35ad5c43c55a36bb",
+      "name": "GitHub Research Agent",
+      "role": "Sub-Agent",
+      "tools": ["github"]
+    },
+    {
+      "agent_id": "698c5a5a6b632a1e29d76729",
+      "name": "Standards Evaluator Agent",
+      "role": "Sub-Agent",
+      "tools": []
+    },
+    {
+      "agent_id": "698c5a822d18729588e6e548",
+      "name": "Proposal Writer Agent",
+      "role": "Sub-Agent",
+      "tools": []
+    }
+  ],
+  "all_agent_ids": [
+    "698c5aa1ba1a602a8551eb37",
+    "698c5a273b7504a827880fcc",
+    "698c5a3f35ad5c43c55a36bb",
+    "698c5a5a6b632a1e29d76729",
+    "698c5a822d18729588e6e548"
+  ],
+  "integrations": [
+    {
+      "tool_name": "notion",
+      "tool_source": "composio",
+      "actions": ["NOTION_FETCH_DATABASE", "NOTION_FETCH_DATA", "NOTION_SEARCH_NOTION_PAGE"],
+      "used_by": "Requirements Agent"
+    },
+    {
+      "tool_name": "github",
+      "tool_source": "composio",
+      "actions": ["GITHUB_SEARCH_REPOSITORIES", "GITHUB_GET_REPOSITORY_CONTENT"],
+      "used_by": "GitHub Research Agent"
+    }
+  ],
+  "created_at": "2026-02-11T00:00:00Z",
+  "status": "completed"
+}

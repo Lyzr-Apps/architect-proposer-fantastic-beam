@@ -1,0 +1,105 @@
+{
+  "agent_name": "Requirements Agent",
+  "agent_id": "698c5a273b7504a827880fcc",
+  "agent_purpose": "assistant",
+  "description": "Fetches client requirements, system designs, and project specifications from Notion workspace",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "technical_requirements": [
+          "string"
+        ],
+        "business_objectives": [
+          "string"
+        ],
+        "constraints": [
+          "string"
+        ],
+        "stakeholders": [
+          "string"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample fetched requirements for a hypothetical software system development project.",
+      "data": {
+        "technical_requirements": [
+          "The system must support user authentication via OAuth2.",
+          "Integration with third-party APIs (RESTful) is required.",
+          "Responsive UI compatible with mobile and desktop browsers.",
+          "Database choice: PostgreSQL (Cloud hosted).",
+          "Support for role-based access control (RBAC)."
+        ],
+        "business_objectives": [
+          "Automate the onboarding process for new customers.",
+          "Reduce manual data entry by 75% within the first quarter.",
+          "Provide analytics dashboard for actionable business insights.",
+          "Achieve system uptime of 99.9%."
+        ],
+        "constraints": [
+          "Deployment only permitted on AWS or Azure cloud infrastructure.",
+          "Data must not leave the European Union (GDPR compliance).",
+          "Frontend must use React; backend limited to Node.js or Python."
+        ],
+        "stakeholders": [
+          "IT Manager (Project owner)",
+          "Marketing Director",
+          "Compliance Officer",
+          "External API Provider Representative"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Requirements Agent",
+      "timestamp": "2024-06-13T13:10:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample fetched requirements for a hypothetical software system development project.",
+      "data": {
+        "technical_requirements": [
+          "The system must support user authentication via OAuth2.",
+          "Integration with third-party APIs (RESTful) is required.",
+          "Responsive UI compatible with mobile and desktop browsers.",
+          "Database choice: PostgreSQL (Cloud hosted).",
+          "Support for role-based access control (RBAC)."
+        ],
+        "business_objectives": [
+          "Automate the onboarding process for new customers.",
+          "Reduce manual data entry by 75% within the first quarter.",
+          "Provide analytics dashboard for actionable business insights.",
+          "Achieve system uptime of 99.9%."
+        ],
+        "constraints": [
+          "Deployment only permitted on AWS or Azure cloud infrastructure.",
+          "Data must not leave the European Union (GDPR compliance).",
+          "Frontend must use React; backend limited to Node.js or Python."
+        ],
+        "stakeholders": [
+          "IT Manager (Project owner)",
+          "Marketing Director",
+          "Compliance Officer",
+          "External API Provider Representative"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Requirements Agent",
+      "timestamp": "2024-06-13T13:10:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T10:34:02.377551",
+  "test_message_used": "Hello, provide a sample response"
+}

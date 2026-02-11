@@ -1,0 +1,101 @@
+{
+  "agent_name": "Proposal Writer Agent",
+  "agent_id": "698c5a822d18729588e6e548",
+  "agent_purpose": "assistant",
+  "description": "Generates structured technical proposal documents with executive summary, architecture recommendations, implementation roadmap, and risk assessments",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "executive_summary": "string",
+        "architecture_recommendations": [
+          "string"
+        ],
+        "implementation_roadmap": [
+          "string"
+        ],
+        "risk_assessment": [
+          "string"
+        ],
+        "estimated_timeline": "string",
+        "estimated_budget": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "This proposal recommends the implementation of a cloud-based customer relationship management (CRM) system to streamline sales processes, improve customer service, and enable data-driven decision-making. Leveraging a scalable cloud architecture, the proposed solution offers rapid deployment, cost efficiency, and enhanced security.",
+      "data": {
+        "executive_summary": "The proposed cloud-based CRM system provides the organization with a unified platform to manage customer interactions, automate workflows, and analyze sales performance. By adopting this solution, the business can achieve increased sales productivity, improved customer engagement, and reduced IT overhead. The recommended approach capitalizes on leading SaaS providers, offering rapid onboarding and future scalability.",
+        "architecture_recommendations": [
+          "Adopt a SaaS CRM platform (e.g., Salesforce, Microsoft Dynamics 365) hosted on a secure, compliant cloud provider.",
+          "Integrate existing ERP and marketing automation tools via standardized APIs to ensure seamless data flow.",
+          "Implement single sign-on (SSO) and role-based access controls for enhanced security and ease of use.",
+          "Leverage built-in analytics dashboards and custom reporting capabilities for real-time insights."
+        ],
+        "implementation_roadmap": [
+          "Phase 1: Requirements gathering and stakeholder alignment (2 weeks)",
+          "Phase 2: Platform selection and initial environment setup (2 weeks)",
+          "Phase 3: Data migration and systems integration (4 weeks)",
+          "Phase 4: User training and change management (2 weeks)",
+          "Phase 5: Go-live and post-deployment support (2 weeks)"
+        ],
+        "risk_assessment": [
+          "Data migration challenges\u2014Mitigation: conduct thorough data mapping and testing prior to cutover.",
+          "User adoption resistance\u2014Mitigation: implement a change management plan, including training and ongoing support.",
+          "Integration issues\u2014Mitigation: utilize proven API connectors and allocate buffer time for troubleshooting.",
+          "Ongoing security threats\u2014Mitigation: enable multi-factor authentication and regular security audits."
+        ],
+        "estimated_timeline": "3 months (12 weeks)",
+        "estimated_budget": "$250,000 - $350,000 (inclusive of licensing, integration, and training costs)"
+      }
+    },
+    "metadata": {
+      "agent_name": "Proposal Writer Agent",
+      "timestamp": "2024-06-13T10:15:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "This proposal recommends the implementation of a cloud-based customer relationship management (CRM) system to streamline sales processes, improve customer service, and enable data-driven decision-making. Leveraging a scalable cloud architecture, the proposed solution offers rapid deployment, cost efficiency, and enhanced security.",
+      "data": {
+        "executive_summary": "The proposed cloud-based CRM system provides the organization with a unified platform to manage customer interactions, automate workflows, and analyze sales performance. By adopting this solution, the business can achieve increased sales productivity, improved customer engagement, and reduced IT overhead. The recommended approach capitalizes on leading SaaS providers, offering rapid onboarding and future scalability.",
+        "architecture_recommendations": [
+          "Adopt a SaaS CRM platform (e.g., Salesforce, Microsoft Dynamics 365) hosted on a secure, compliant cloud provider.",
+          "Integrate existing ERP and marketing automation tools via standardized APIs to ensure seamless data flow.",
+          "Implement single sign-on (SSO) and role-based access controls for enhanced security and ease of use.",
+          "Leverage built-in analytics dashboards and custom reporting capabilities for real-time insights."
+        ],
+        "implementation_roadmap": [
+          "Phase 1: Requirements gathering and stakeholder alignment (2 weeks)",
+          "Phase 2: Platform selection and initial environment setup (2 weeks)",
+          "Phase 3: Data migration and systems integration (4 weeks)",
+          "Phase 4: User training and change management (2 weeks)",
+          "Phase 5: Go-live and post-deployment support (2 weeks)"
+        ],
+        "risk_assessment": [
+          "Data migration challenges\u2014Mitigation: conduct thorough data mapping and testing prior to cutover.",
+          "User adoption resistance\u2014Mitigation: implement a change management plan, including training and ongoing support.",
+          "Integration issues\u2014Mitigation: utilize proven API connectors and allocate buffer time for troubleshooting.",
+          "Ongoing security threats\u2014Mitigation: enable multi-factor authentication and regular security audits."
+        ],
+        "estimated_timeline": "3 months (12 weeks)",
+        "estimated_budget": "$250,000 - $350,000 (inclusive of licensing, integration, and training costs)"
+      }
+    },
+    "metadata": {
+      "agent_name": "Proposal Writer Agent",
+      "timestamp": "2024-06-13T10:15:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T10:34:57.110083",
+  "test_message_used": "Hello, provide a sample response"
+}

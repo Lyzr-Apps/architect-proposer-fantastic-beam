@@ -1,0 +1,103 @@
+{
+  "agent_name": "Standards Evaluator Agent",
+  "agent_id": "698c5a5a6b632a1e29d76729",
+  "agent_purpose": "assistant",
+  "description": "Analyzes gathered requirements and research against established architecture standards, identifying gaps and compliance levels",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "compliance_level": "string",
+        "gaps_identified": [
+          "string"
+        ],
+        "risk_assessment": [
+          "string"
+        ],
+        "recommendations": [
+          "string"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Standards compliance evaluation completed. The assessment reveals moderate compliance with industry frameworks, with several identified gaps in security controls, data governance, and architectural documentation. Key risks include insufficient disaster recovery planning and incomplete API security standards. Recommendations focus on implementing missing security controls, enhancing documentation standards, and establishing formal architectural review processes.",
+      "data": {
+        "compliance_level": "Medium",
+        "gaps_identified": [
+          "Incomplete disaster recovery and business continuity documentation",
+          "Missing formal API security standards and authentication protocols",
+          "Insufficient data classification and protection mechanisms",
+          "Lack of comprehensive architectural decision records (ADRs)",
+          "Incomplete security logging and monitoring framework",
+          "Missing formal change management and version control policies"
+        ],
+        "risk_assessment": [
+          "High Risk: Inadequate disaster recovery capabilities may lead to extended downtime during incidents",
+          "Medium Risk: Inconsistent API security practices could expose sensitive data to unauthorized access",
+          "Medium Risk: Lack of data classification framework may result in GDPR/compliance violations",
+          "Low Risk: Missing ADRs reduce traceability of architectural decisions and technical debt management",
+          "Medium Risk: Insufficient logging may impair incident response and forensic analysis"
+        ],
+        "recommendations": [
+          "Implement ISO 27001 controls for disaster recovery with RTO/RPO targets under 4 hours",
+          "Adopt OWASP API Security Top 10 guidelines and implement OAuth 2.0/OpenID Connect",
+          "Establish data classification framework aligned with GDPR and SOC 2 requirements",
+          "Implement TOGAF Architecture Governance Framework with formal ADR process",
+          "Deploy centralized logging solution compliant with NIST SP 800-92 guidelines",
+          "Conduct quarterly architecture review boards to assess technical debt and compliance gaps"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Standards Evaluator Agent",
+      "timestamp": "2025-01-10T12:00:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Standards compliance evaluation completed. The assessment reveals moderate compliance with industry frameworks, with several identified gaps in security controls, data governance, and architectural documentation. Key risks include insufficient disaster recovery planning and incomplete API security standards. Recommendations focus on implementing missing security controls, enhancing documentation standards, and establishing formal architectural review processes.",
+      "data": {
+        "compliance_level": "Medium",
+        "gaps_identified": [
+          "Incomplete disaster recovery and business continuity documentation",
+          "Missing formal API security standards and authentication protocols",
+          "Insufficient data classification and protection mechanisms",
+          "Lack of comprehensive architectural decision records (ADRs)",
+          "Incomplete security logging and monitoring framework",
+          "Missing formal change management and version control policies"
+        ],
+        "risk_assessment": [
+          "High Risk: Inadequate disaster recovery capabilities may lead to extended downtime during incidents",
+          "Medium Risk: Inconsistent API security practices could expose sensitive data to unauthorized access",
+          "Medium Risk: Lack of data classification framework may result in GDPR/compliance violations",
+          "Low Risk: Missing ADRs reduce traceability of architectural decisions and technical debt management",
+          "Medium Risk: Insufficient logging may impair incident response and forensic analysis"
+        ],
+        "recommendations": [
+          "Implement ISO 27001 controls for disaster recovery with RTO/RPO targets under 4 hours",
+          "Adopt OWASP API Security Top 10 guidelines and implement OAuth 2.0/OpenID Connect",
+          "Establish data classification framework aligned with GDPR and SOC 2 requirements",
+          "Implement TOGAF Architecture Governance Framework with formal ADR process",
+          "Deploy centralized logging solution compliant with NIST SP 800-92 guidelines",
+          "Conduct quarterly architecture review boards to assess technical debt and compliance gaps"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Standards Evaluator Agent",
+      "timestamp": "2025-01-10T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T10:34:38.022817",
+  "test_message_used": "Hello, provide a sample response"
+}

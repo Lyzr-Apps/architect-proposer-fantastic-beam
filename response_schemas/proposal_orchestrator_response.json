@@ -1,0 +1,99 @@
+{
+  "agent_name": "Proposal Orchestrator",
+  "agent_id": "698c5aa1ba1a602a8551eb37",
+  "agent_purpose": "assistant",
+  "description": "Coordinates sub-agents to gather requirements, research competitors, evaluate standards, and generate unified technical proposals",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "requirements_summary": "string",
+        "research_summary": "string",
+        "standards_summary": "string",
+        "final_proposal": "string",
+        "sub_agent_outputs": {
+          "Requirements Agent": {
+            "output": "string"
+          },
+          "GitHub Research Agent": {
+            "output": "string"
+          },
+          "Standards Evaluator Agent": {
+            "output": "string"
+          },
+          "Proposal Writer Agent": {
+            "output": "string"
+          }
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample proposal generation orchestrated successfully. Each specialized sub-agent completed its task, enabling a full technical proposal to be synthesized for Solutions Architects.",
+      "data": {
+        "requirements_summary": "Client requirements were fetched from Notion and synthesized as: The application must support single sign-on (SSO) via OAuth, scale for 10,000 concurrent users, ensure GDPR compliance, offer a REST API, and provide a web dashboard for analytics.",
+        "research_summary": "GitHub competitive research identified trending open-source projects implementing scalable OAuth-based authentication and GDPR-compliant REST APIs. Key patterns from top repositories include modular microservices for auth, container-based deployment (Docker/Kubernetes), and React-based analytics dashboards.",
+        "standards_summary": "Architecture standards review confirms proposal aligns with company reference frameworks (12-factor apps), security best practices (OWASP), and cloud design patterns. Gaps identified: monitoring and alert coverage needs strengthening; codebase to enforce stricter linting.",
+        "final_proposal": "This technical proposal details a system leveraging microservices for authentication and analytics, supporting OAuth SSO and a scalable REST API\u2014deployed in a containerized environment. GDPR compliance mechanisms include data encryption at rest/transit and integrated user consent management. The frontend utilizes a React web dashboard interfacing with backend analytics through secured endpoints. Architecture recommendations address identified monitoring gaps and suggest automated code linting as part of the CI/CD pipeline.",
+        "sub_agent_outputs": {
+          "Requirements Agent": {
+            "output": "Fetched from Notion: OAuth SSO, scalability (10,000 users), GDPR compliance, REST API, and analytics dashboard."
+          },
+          "GitHub Research Agent": {
+            "output": "Reviewed top 5 open-source projects and architectural samples for OAuth, GDPR, REST APIs, and scalable web apps\u2014recorded major technology choices and patterns."
+          },
+          "Standards Evaluator Agent": {
+            "output": "Checked proposal compliance with internal standards: matches company frameworks; minor improvements suggested for monitoring and code quality."
+          },
+          "Proposal Writer Agent": {
+            "output": "Synthesized full technical proposal document addressing requirements, leveraging open-source patterns, and explicitly stating compliance with all applicable standards."
+          }
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "Proposal Orchestrator",
+      "timestamp": "2024-06-09T14:00:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample proposal generation orchestrated successfully. Each specialized sub-agent completed its task, enabling a full technical proposal to be synthesized for Solutions Architects.",
+      "data": {
+        "requirements_summary": "Client requirements were fetched from Notion and synthesized as: The application must support single sign-on (SSO) via OAuth, scale for 10,000 concurrent users, ensure GDPR compliance, offer a REST API, and provide a web dashboard for analytics.",
+        "research_summary": "GitHub competitive research identified trending open-source projects implementing scalable OAuth-based authentication and GDPR-compliant REST APIs. Key patterns from top repositories include modular microservices for auth, container-based deployment (Docker/Kubernetes), and React-based analytics dashboards.",
+        "standards_summary": "Architecture standards review confirms proposal aligns with company reference frameworks (12-factor apps), security best practices (OWASP), and cloud design patterns. Gaps identified: monitoring and alert coverage needs strengthening; codebase to enforce stricter linting.",
+        "final_proposal": "This technical proposal details a system leveraging microservices for authentication and analytics, supporting OAuth SSO and a scalable REST API\u2014deployed in a containerized environment. GDPR compliance mechanisms include data encryption at rest/transit and integrated user consent management. The frontend utilizes a React web dashboard interfacing with backend analytics through secured endpoints. Architecture recommendations address identified monitoring gaps and suggest automated code linting as part of the CI/CD pipeline.",
+        "sub_agent_outputs": {
+          "Requirements Agent": {
+            "output": "Fetched from Notion: OAuth SSO, scalability (10,000 users), GDPR compliance, REST API, and analytics dashboard."
+          },
+          "GitHub Research Agent": {
+            "output": "Reviewed top 5 open-source projects and architectural samples for OAuth, GDPR, REST APIs, and scalable web apps\u2014recorded major technology choices and patterns."
+          },
+          "Standards Evaluator Agent": {
+            "output": "Checked proposal compliance with internal standards: matches company frameworks; minor improvements suggested for monitoring and code quality."
+          },
+          "Proposal Writer Agent": {
+            "output": "Synthesized full technical proposal document addressing requirements, leveraging open-source patterns, and explicitly stating compliance with all applicable standards."
+          }
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "Proposal Orchestrator",
+      "timestamp": "2024-06-09T14:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T10:35:17.788271",
+  "test_message_used": "Hello, provide a sample response"
+}
